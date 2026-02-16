@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Portfolio - Rajunior Campbell</title>
+    <meta name="description" content="Portfolio of Rajunior Campbell, a frontend developer specializing in React JS and Tailwind CSS." />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__content">
+        <div class="header__logo-container">
+          <div class="header__logo-img-cont">
+            <img
+              src="./assets/img/avatar.png"
+              alt="Rajunior Campbell Logo Image"
+              class="header__logo-img"
+            />
+          </div>
+          <span class="header__logo-sub">Rajunior Campbell</span>
+        </div>
+        <div class="header__main">
+          <ul class="header__links">
+            <li class="header__link-wrapper">
+              <a href="./index.html" class="header__link"> Home </a>
+            </li>
+            <li class="header__link-wrapper">
+              <a href="./index.html#projects" class="header__link">
+                Projects
+              </a>
+            </li>
+            
+            <li class="header__link-wrapper">
+              <a href="./index.html#about" class="header__link">About </a>
+            </li>
+
+            <li class="header__link-wrapper">
+              <a href="./index.html#contact" class="header__link"> Contact </a>
+            </li>
+          </ul>
+          <div class="header__main-ham-menu-cont">
+            
+            <img
+              src="./assets/svg/menu.svg"
+              alt="hamburger menu"
+              class="header__main-ham-menu"
+            />
+            <img
+              src="./assets/svg/close.svg"
+              alt="hamburger menu close"
+              class="header__main-ham-menu-close d-none"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="header__sm-menu">
+        <div class="header__sm-menu-content">
+          <ul class="header__sm-menu-links">
+            <li class="header__sm-menu-link">
+              <a href="./index.html"> Home </a>
+            </li>
+
+            <li class="header__sm-menu-link">
+              <a href="./index.html#projects"> Projects </a>
+            </li>
+
+            <li class="header__sm-menu-link">
+              <a href="./index.html#about"> About </a>
+            </li>
+            
+
+            <li class="header__sm-menu-link">
+              <a href="./index.html#contact"> Contact </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <section class="home-hero">
+      <div class="home-hero__content">
+        <h1 class="heading-primary">Hey, My name is Rajunior Campbell</h1>
+        <div class="home-hero__info">
+          <p class="text-primary">
+            I’m a Computer Science student and aspiring Front-End Engineer based in Miami, Florida with a strong foundation in <strong>HTML, CSS, JavaScript, and React</strong>. 
+                I enjoy building responsive, user-focused web applications using <strong>Tailwind CSS</strong>, and 
+                  I’m comfortable working with <strong>Git, Figma, and Node.js</strong> to support modern development workflows. 
+        </div>
+        <div class="home-hero__cta">
+          <a href="./#projects" class="btn btn--bg">See my projects</a>
+        </div>
+      </div>
+      <div class="home-hero__socials">
+        <div class="home-hero__social">
+          <a href="https://www.linkedin.com/in/rajunior-campbell-reactdev/" class="home-hero__social-icon-link">
+            <img
+              src="./assets/img/linkedin-ico.png"
+              alt="icon"
+              class="home-hero__social-icon"
+            />
+          </a>
+        </div>
+        <div class="home-hero__social">
+          <a href="https://github.com/rajuniorC" class="home-hero__social-icon-link">
+            <img
+              src="./assets/img/github-ico.png"
+              alt="icon"
+              class="home-hero__social-icon"
+            />
+          </a>
+        </div>
+
+          <div class="home-hero__social">
+            <a class="resume" href="files/Rajunior_Campbell_CS_Resume.pdf"><span><i class="fa-solid fa-file home-hero__social-icon-link"></i></span></a>
+          </div>
+        </div>
+      </div>
+      <div class="home-hero__mouse-scroll-cont">
+        <div class="mouse"></div>
+      </div>
+    </section>
+    
+    
+        <section id="projects" class="projects sec-pad">
+      <div class="main-container">
+        <h2 class="heading heading-sec heading-sec__mb-bg">
+          <span class="heading-sec__main">Projects</span>
+          <span class="heading-sec__sub">
+            All my projects include links to the code and live version. Click the button to learn more about each one.
+          </span>
+        </h2>
+
+        <div class="projects__content">
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img
+                src="./assets/img/sparkled.png"
+                alt="Software Screenshot"
+                class="projects__row-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">Sparkled Dating App</h3>
+              <p class="projects__row-content-desc">
+               Sparkled is a full-stack dating app featuring real-time messaging, profile management, and monetization features—built to solve real connection problems for real users.
+              </p>
+              <a
+                href="https://github.com/RajuniorC/dating-app"
+                class="btn btn--med btn--theme dynamicBgClr"
+                >Learn more</a
+              >
+            </div>
+          </div>
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img
+                src="./assets/img/code-guess.png"
+                alt="Software Screenshot"
+                class="projects__row-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">Code Guess</h3>
+              <p class="projects__row-content-desc">
+                Built an interactive word-guessing game featuring programming terminology 
+                with real-time feedback and modular component architecture using React and Vite.
+              </p>
+              <a
+                href="https://github.com/RajuniorC/assembly-game"
+                class="btn btn--med btn--theme dynamicBgClr"
+                >Learn more</a
+              >
+            </div>
+          </div>
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img
+                src="./assets/img/movie watchlist 3.png"
+                alt="Software Screenshot"
+                class="projects__row-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">Movie Watchlist</h3>
+              <p class="projects__row-content-desc">
+                 Engineered a persistent content discovery application as measured by the 
+                 retention of user-curated data across browser sessions, by 
+                 implementing LocalStorage logic and integrating the 
+                 OMDb RESTful API with asynchronous JavaScript.
+              </p>
+              <a
+                href="https://github.com/RajuniorC/movie-watchlist"
+                class="btn btn--med btn--theme dynamicBgClr"
+                >Learn more</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    
+    
+    <section id="about" class="about sec-pad">
+      <div class="main-container">
+        <h2 class="heading heading-sec heading-sec__mb-med">
+          <span class="heading-sec__main">About Me</span>
+          <span class="heading-sec__sub">
+            <p>I’ve been building projects using modern front-end technologies like HTML, CSS, JavaScript, and I’m actively working with responsive design, CSS Grid/Flexbox, and component-based layouts. 
+            Recently, I’ve been building full applications (like a restaurant app) and improving my skills in making websites look great and work smoothly on all screen sizes.
+            </p>
+          </span>
+        </h2>
+        <div class="about__content">
+          <div class="about__content-education">
+            <h3 class="about__content-title">My Education</h3>
+              <div class="timeline">
+                <!-- Bachelor's Degree - In Progress -->
+                <div class="timeline-item in-progress">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-date">Aug 2024 - Dec 2026</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Bachelor of Science</h3>
+                        <div class="timeline-subtitle">Florida International University (FIU)</div>
+                        <p class="timeline-description">
+                            Currently pursuing a Bachelor of Science degree with a focus on advanced computer science concepts, 
+                            software development, and modern web technologies. Expected graduation Fall 2026.
+                        </p>
+                        <span class="timeline-status status-in-progress">In Progress</span>
+                    </div>
+                </div>
+
+                <!-- Associate Degree - Completed -->
+                <div class="timeline-item completed">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-date">2022 - 2024</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Associate Degree in Computer Science</h3>
+                        <div class="timeline-subtitle">Broward College</div>
+                        <p class="timeline-description">
+                            Completed foundational coursework in computer science, including programming fundamentals, 
+                            data structures, algorithms, and mathematics. Built a strong foundation for advanced studies.
+                        </p>
+                        <span class="timeline-status status-completed">Completed</span>
+                    </div>
+                  </div>
+              </div>
+          </div>
+        </div>
+          <div class="about__content-skills">
+            <h3 class="about__content-title">My Skills</h3>
+            <div class="skills">
+              <div class="skills__skill"><span><i class="fa-brands fa-html5"></i></span>HTML</div>
+              <div class="skills__skill"><span><i class="fa-brands fa-css3-alt"></i></span>CSS</div>
+              <div class="skills__skill"><span><i class="fa-brands fa-js"></i></span>JavaScript</div>
+              <div class="skills__skill"><span><i class="fa-brands fa-react"></i></span>React</div>
+              <div class="skills__skill"><span><i class="fa-brands fa-js"></i></span>TypeScript</div>
+              <div class="skills__skill"><span><i class="fa-brands fa-node-js"></i></span>Node JS</div>
+              <div class="skills__skill"><span><i class="fa-brands fa-java"></i></span>Java</div>
+              <div class="skills__skill"><span><i class="fa-brands fa-git-alt"></i></span>Git</div>
+              <div class="skills__skill"><span><i class="fa-brands fa-figma"></i></span>Figma</div>
+              <div class="skills__skill">Tailwind CSS</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+        
+        
+    
+        
+        
+       
+    
+    
+
+    
+    
+    <section id="contact" class="contact sec-pad ">
+      <div class="main-container">
+        <h2>Contact Me</h2>
+        <p class="contact__desc">Feel free to reach out to me for any inquiries, collaborations, or just to say hi! I'm always open to connecting with fellow developers, potential employers, and anyone interested in my work.</p>
+        <div class="contact__info">
+            <div class="email">
+                <p>Email: <a href="mailto:rajunior0423@gmail.com">rajunior0423@gmail.com</a></p>
+            </div>
+
+            <div class="phone">
+                <p>Phone: <a href="tel:+1(954)-678-8311">+1 (954) 678-8311</a></p>  
+            </div>
+        </div>
+      </div>
+    </section>
+
+
+    <footer class="main-footer">
+      <div class="main-container">
+        <div class="main-footer__upper">
+          <div class="main-footer__row main-footer__row-1">
+            <h2 class="heading heading-sm main-footer__heading-sm">
+              <span>Social</span>
+            </h2>
+            <div class="main-footer__social-cont">
+              <a target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/rajunior-campbell-reactdev/">
+                <img
+                  class="main-footer__icon"
+                  src="./assets/img/linkedin-ico.png"
+                  alt="icon"
+                />
+              </a>
+              <a target="_blank" rel="noreferrer" href="https://github.com/rajuniorC">
+                <img
+                  class="main-footer__icon"
+                  src="./assets/img/github-ico.png"
+                  alt="icon"
+                />
+              </a>
+            </div>
+          </div>
+          <div class="main-footer__row main-footer__row-2">
+            <h4 class="heading heading-sm text-lt">Rajunior Campbell</h4>
+            <p class="main-footer__short-desc">
+              &copy; 2026 Rajunior Campbell. All rights reserved.
+            </p>
+          </div>
+        </div>
+
+        <!-- If you give me some credit or shoutout here by linking to my website, then it will be a big thing for me and will help me a lot :)
+        <div class="main-footer__lower">
+          &copy; Copyright 2021. Made by
+          <a rel="noreferrer" target="_blank" href="https://rammaheshwari.com"
+            >Ram Maheshwari</a
+          >
+        </div>
+         -->
+      </div>
+    </footer>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
